@@ -14,7 +14,8 @@ Descartado: `npm audit fix` geral (escopo maior que o pedido).
 - `package.json`
 - `package-lock.json`: além de `next`, `sharp` (0.34.5 → 0.35.6) e `postcss` (8.5.8 → 8.5.23),
   sobem os binários `@img/*` do sharp e o grupo `@babel/*` 7.29.x do `eslint-config-next`.
-  Sai a cópia interna do `postcss` 8.4.31 que o Next antigo trazia.
+  Sai a cópia interna do `postcss` 8.4.31 que o Next antigo trazia. Entram
+  `@next/safe-image-optimization` (dependência nova do Next) e `zod` 4.6.7 (indireta).
   Todas as versões novas foram publicadas há mais de 24 h.
 
 ## Verificação (substitui TDD, não há código novo)
@@ -25,8 +26,9 @@ Descartado: `npm audit fix` geral (escopo maior que o pedido).
    o webpack compila as mesmas páginas.
 
 ## Riscos
-- Diferenças de comportamento entre 16.2 e 16.5. Testar o preview da Vercel antes do merge.
-- `sharp` sobe de minor numa linha 0.x (0.34 → 0.35). Conferir as imagens no preview.
+- Diferenças de comportamento entre 16.2 e 16.5. O repositório não gera preview na Vercel:
+  testar localmente (`next build` + `next start`) ou num deploy manual com ok do Ives.
+- `sharp` sobe de minor numa linha 0.x (0.34 → 0.35). Conferir as imagens nesse teste.
 - O projeto não tem testes automatizados; a verificação é build + lint + tipos.
 
 ## Pronto quando

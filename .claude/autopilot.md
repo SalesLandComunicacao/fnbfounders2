@@ -18,11 +18,12 @@
 - Banco de teste: não usa banco
 
 ## Deploy
-- Projeto ligado à Vercel (pasta `.vercel/`). Confirmar se o merge na main publica sozinho antes do primeiro merge.
+- O repositório no GitHub não tem integração com a Vercel: o merge não publica sozinho e PR não gera preview.
+- O checkout local tem `.vercel/` (projeto ligado pela CLI); deploy é manual com `vercel`, só com ok do Ives.
 - O Ives revisa o diff antes do merge.
 
 ## Ganchos pós-merge
-- Conferir o deploy da Vercel
+- Nenhum automático. Se o Ives pedir deploy, conferir a URL publicada.
 
 ## Convenções do projeto
 - Next.js 16 (App Router) + Tailwind 4. Ler `node_modules/next/dist/docs/` antes de escrever código (ver AGENTS.md).
