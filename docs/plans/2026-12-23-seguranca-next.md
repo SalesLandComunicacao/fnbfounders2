@@ -14,8 +14,8 @@ Descartado: `npm audit fix` geral (escopo maior que o pedido).
 - `package.json`
 - `package-lock.json`: além de `next`, `sharp` (0.34.5 → 0.35.6) e `postcss` (8.5.8 → 8.5.23),
   sobem os binários `@img/*` do sharp e o grupo `@babel/*` 7.29.x do `eslint-config-next`.
-  Sai a cópia interna do `postcss` 8.4.31 que o Next antigo trazia. Entram
-  `@next/safe-image-optimization` (dependência nova do Next) e `zod` 4.6.7 (indireta).
+  Sai a cópia interna do `postcss` 8.4.31 que o Next antigo trazia. Entra
+  `@next/safe-image-optimization` (dependência nova do Next) e o `zod` indireto sobe de 4.3.6 para 4.6.7.
   Todas as versões novas foram publicadas há mais de 24 h.
 
 ## Verificação (substitui TDD, não há código novo)
